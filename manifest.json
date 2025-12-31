@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Scroll",
+  "version": "1.0",
+  "description": "Automatically scrolls pages up and down.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Auto Scroll"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
